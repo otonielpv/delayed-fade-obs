@@ -30,6 +30,9 @@ extern "C" {
 extern const char *PLUGIN_NAME;
 extern const char *PLUGIN_VERSION;
 
+// Transition declaration
+extern struct obs_source_info delayed_fade_transition;
+
 void obs_log(int log_level, const char *format, ...);
 extern void blogva(int log_level, const char *format, va_list args);
 

@@ -15,6 +15,9 @@
 !CMakePresets.json
 !LICENSE
 !README.md
+!INSTALACION.md
+!install.ps1
+!create-package.ps1
 
 # Exclude lock files
 *.lock.json

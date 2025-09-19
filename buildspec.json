@@ -33,13 +33,13 @@
     },
     "platformConfig": {
         "macos": {
-            "bundleId": "com.example.plugintemplate-for-obs"
+            "bundleId": "com.otonielpv.delayed-fade-plugin"
         }
     },
-    "name": "plugintemplate-for-obs",
-    "displayName": "Plugin Template for OBS",
+    "name": "delayed-fade-plugin",
+    "displayName": "Delayed Fade Transition",
     "version": "1.0.0",
-    "author": "Your Name Here",
-    "website": "https://example.com",
-    "email": "me@example.com"
+    "author": "Otoniel Pérez",
+    "website": "https://github.com/otonielpv/delayed-fade-obs",
+    "email": "otonielcuentas@gmail.com"
 }
